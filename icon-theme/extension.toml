@@ -1,0 +1,7 @@
+id = "min-icon-theme"
+name = "Min Icon Theme"
+version = "1.0.0"
+schema_version = 1
+authors = ["Phillip Bronzel <hello@phib.ro>"]
+description = "Minimal file and folder icons for Zed, from Artem Laman's Chalice Icons."
+repository = "https://github.com/phibr0/zed-min-theme"

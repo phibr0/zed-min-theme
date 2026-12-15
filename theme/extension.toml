@@ -1,7 +1,7 @@
 id = "min-theme"
 name = "Min Theme"
-version = "0.2.2"
+version = "1.0.0"
 schema_version = 1
 authors = ["Phillip Bronzel <hello@phib.ro>"]
-description = "A port of miguelsolorio's Min Theme for Zed."
+description = "A minimal theme for Zed, inspired by Miguel Solorio's Min Theme."
 repository = "https://github.com/phibr0/zed-min-theme"

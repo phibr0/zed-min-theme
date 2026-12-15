@@ -11,39 +11,49 @@ jobs:
     permissions:
       contents: write
     steps:
-      - name: Create PR
-        uses: huacnlee/zed-extension-action@v1
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 26
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Check generated theme is up to date
+        run: pnpm check
+
+      - name: Create Release
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: >
+          gh release create "${{ github.ref_name }}"
+          --title "Release ${{ github.ref_name }}"
+          --generate-notes
+          theme/themes/min-theme.json
+
+      - name: Update min-theme in the Zed registry
+        uses: huacnlee/zed-extension-action@v2
         with:
           extension-name: min-theme
           push-to: phibr0/extensions
         env:
           COMMITTER_TOKEN: ${{ secrets.COMMITTER_TOKEN }}
 
-      - uses: actions/checkout@v4
+      - name: Check whether min-icon-theme is registered
+        id: icon
+        run: |
+          if curl -fsSL https://raw.githubusercontent.com/zed-industries/extensions/main/extensions.toml | grep -qx '\[min-icon-theme\]'; then
+            echo "registered=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Update min-icon-theme in the Zed registry
+        if: steps.icon.outputs.registered == 'true'
+        uses: huacnlee/zed-extension-action@v2
         with:
-          fetch-depth: 0
-
-      - name: Get Version
-        id: version
-        run: echo "tag=$(git describe --tags --abbrev=0)" >> $GITHUB_OUTPUT
-
-      - name: Create Release
-        id: create_release
-        uses: actions/create-release@v1
+          extension-name: min-icon-theme
+          push-to: phibr0/extensions
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          tag_name: ${{ github.ref_name }}
-          release_name: Release ${{ github.ref_name }}
-          draft: false
-          prerelease: false
-
-      - name: Upload Theme File
-        uses: actions/upload-release-asset@v1
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        with:
-          upload_url: ${{ steps.create_release.outputs.upload_url }}
-          asset_path: ./themes/min-theme.json
-          asset_name: min-theme.json
-          asset_content_type: application/json
+          COMMITTER_TOKEN: ${{ secrets.COMMITTER_TOKEN }}

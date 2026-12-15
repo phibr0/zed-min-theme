@@ -1,0 +1,17 @@
+Min Theme
+
+A minimal theme for Zed: dark and light, each solid or blurred.
+The matching icons are a separate extension, Min Icon Theme.
+
+Inspired by Miguel Solorio's Min Theme for VS Code: https://github.com/miguelsolorio/min-theme
+Icons from Artem Laman's Chalice Icons: https://github.com/artlaman/chalice-icon-theme
+
+
+Development
+
+Requires Node 26+ and pnpm. Colors are in src/dark.ts and src/light.ts.
+
+  pnpm install
+  pnpm dev     live-reloading "(Dev)" copy of the theme in Zed
+  pnpm build   writes theme/themes/min-theme.json
+  pnpm format  formats the sources with oxfmt
