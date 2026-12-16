@@ -97,9 +97,9 @@
         "terminal.ansi.red": "#FA7584",
         "terminal.ansi.bright_red": "#FF9AA3",
         "terminal.ansi.dim_red": "#C9636D",
-        "terminal.ansi.green": "#6ED087",
-        "terminal.ansi.bright_green": "#9AE6AA",
-        "terminal.ansi.dim_green": "#61AB73",
+        "terminal.ansi.green": "#77AE83",
+        "terminal.ansi.bright_green": "#98C5A1",
+        "terminal.ansi.dim_green": "#628C6B",
         "terminal.ansi.yellow": "#FFAB70",
         "terminal.ansi.bright_yellow": "#FFCBA0",
         "terminal.ansi.dim_yellow": "#D29164",
@@ -109,9 +109,9 @@
         "terminal.ansi.magenta": "#E394DC",
         "terminal.ansi.bright_magenta": "#F5B5EF",
         "terminal.ansi.dim_magenta": "#BA7DB4",
-        "terminal.ansi.cyan": "#4DCCD5",
-        "terminal.ansi.bright_cyan": "#86E2E9",
-        "terminal.ansi.dim_cyan": "#4BA8AF",
+        "terminal.ansi.cyan": "#79B8FF",
+        "terminal.ansi.bright_cyan": "#9FD2FF",
+        "terminal.ansi.dim_cyan": "#6898CF",
         "terminal.ansi.white": "#BBBBBB",
         "terminal.ansi.bright_white": "#F8F8F8",
         "terminal.ansi.dim_white": "#888888",
@@ -174,7 +174,7 @@
           "#E394DC",
           "#FFAB70",
           "#FA7584",
-          "#6ED087"
+          "#77AE83"
         ],
         "players": [
           {
@@ -408,9 +408,9 @@
         "terminal.ansi.red": "#FA7584",
         "terminal.ansi.bright_red": "#FF9AA3",
         "terminal.ansi.dim_red": "#C9636D",
-        "terminal.ansi.green": "#6ED087",
-        "terminal.ansi.bright_green": "#9AE6AA",
-        "terminal.ansi.dim_green": "#61AB73",
+        "terminal.ansi.green": "#77AE83",
+        "terminal.ansi.bright_green": "#98C5A1",
+        "terminal.ansi.dim_green": "#628C6B",
         "terminal.ansi.yellow": "#FFAB70",
         "terminal.ansi.bright_yellow": "#FFCBA0",
         "terminal.ansi.dim_yellow": "#D29164",
@@ -420,9 +420,9 @@
         "terminal.ansi.magenta": "#E394DC",
         "terminal.ansi.bright_magenta": "#F5B5EF",
         "terminal.ansi.dim_magenta": "#BA7DB4",
-        "terminal.ansi.cyan": "#4DCCD5",
-        "terminal.ansi.bright_cyan": "#86E2E9",
-        "terminal.ansi.dim_cyan": "#4BA8AF",
+        "terminal.ansi.cyan": "#79B8FF",
+        "terminal.ansi.bright_cyan": "#9FD2FF",
+        "terminal.ansi.dim_cyan": "#6898CF",
         "terminal.ansi.white": "#BBBBBB",
         "terminal.ansi.bright_white": "#F8F8F8",
         "terminal.ansi.dim_white": "#888888",
@@ -485,7 +485,7 @@
           "#E394DC",
           "#FFAB70",
           "#FA7584",
-          "#6ED087"
+          "#77AE83"
         ],
         "players": [
           {
@@ -720,9 +720,9 @@
         "terminal.ansi.red": "#D32F2F",
         "terminal.ansi.bright_red": "#A82D2A",
         "terminal.ansi.dim_red": "#E6675E",
-        "terminal.ansi.green": "#22863A",
-        "terminal.ansi.bright_green": "#216A31",
-        "terminal.ansi.dim_green": "#5AA164",
+        "terminal.ansi.green": "#468246",
+        "terminal.ansi.bright_green": "#3A683A",
+        "terminal.ansi.dim_green": "#6E9E6D",
         "terminal.ansi.yellow": "#CA6800",
         "terminal.ansi.bright_yellow": "#A45818",
         "terminal.ansi.dim_yellow": "#DF8F55",
@@ -732,9 +732,9 @@
         "terminal.ansi.magenta": "#C2185B",
         "terminal.ansi.bright_magenta": "#981B48",
         "terminal.ansi.dim_magenta": "#D6587B",
-        "terminal.ansi.cyan": "#008595",
-        "terminal.ansi.bright_cyan": "#146B77",
-        "terminal.ansi.dim_cyan": "#54A1AE",
+        "terminal.ansi.cyan": "#1976D2",
+        "terminal.ansi.bright_cyan": "#1D60A6",
+        "terminal.ansi.dim_cyan": "#5596E1",
         "terminal.ansi.white": "#8A8A8A",
         "terminal.ansi.bright_white": "#606060",
         "terminal.ansi.dim_white": "#A0A0A0",
@@ -797,7 +797,7 @@
           "#C2185B",
           "#CA6800",
           "#D32F2F",
-          "#22863A"
+          "#468246"
         ],
         "players": [
           {
@@ -1031,9 +1031,9 @@
         "terminal.ansi.red": "#D32F2F",
         "terminal.ansi.bright_red": "#A82D2A",
         "terminal.ansi.dim_red": "#E6675E",
-        "terminal.ansi.green": "#22863A",
-        "terminal.ansi.bright_green": "#216A31",
-        "terminal.ansi.dim_green": "#5AA164",
+        "terminal.ansi.green": "#468246",
+        "terminal.ansi.bright_green": "#3A683A",
+        "terminal.ansi.dim_green": "#6E9E6D",
         "terminal.ansi.yellow": "#CA6800",
         "terminal.ansi.bright_yellow": "#A45818",
         "terminal.ansi.dim_yellow": "#DF8F55",
@@ -1043,9 +1043,9 @@
         "terminal.ansi.magenta": "#C2185B",
         "terminal.ansi.bright_magenta": "#981B48",
         "terminal.ansi.dim_magenta": "#D6587B",
-        "terminal.ansi.cyan": "#008595",
-        "terminal.ansi.bright_cyan": "#146B77",
-        "terminal.ansi.dim_cyan": "#54A1AE",
+        "terminal.ansi.cyan": "#1976D2",
+        "terminal.ansi.bright_cyan": "#1D60A6",
+        "terminal.ansi.dim_cyan": "#5596E1",
         "terminal.ansi.white": "#8A8A8A",
         "terminal.ansi.bright_white": "#606060",
         "terminal.ansi.dim_white": "#A0A0A0",
@@ -1108,7 +1108,7 @@
           "#C2185B",
           "#CA6800",
           "#D32F2F",
-          "#22863A"
+          "#468246"
         ],
         "players": [
           {

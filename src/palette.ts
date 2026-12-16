@@ -28,8 +28,6 @@ export interface Palette {
   hue: {
     red: string;
     orange: string;
-    green: string;
-    cyan: string;
     blue: string;
     purple: string;
     pink: string;
@@ -55,6 +53,7 @@ export function resolve(p: Palette) {
   const h = p.hue;
   const dark = p.appearance === "dark";
   const git = (hue: number) => oklch(p.git.l, p.git.c, hue);
+  const green = git(p.git.added);
 
   const away = dark ? 1 : -1;
   const ansi = (color: string): Triple => [
@@ -88,7 +87,7 @@ export function resolve(p: Palette) {
     status: {
       error: h.red,
       warning: h.orange,
-      created: git(p.git.added),
+      created: green,
       deleted: git(p.git.deleted),
       modified: git(p.git.modified),
       conflict: h.red,
@@ -104,18 +103,18 @@ export function resolve(p: Palette) {
       punctuation: g.text,
       ...p.syntax,
     },
-    accents: [h.blue, h.purple, h.pink, h.orange, h.red, h.green],
+    accents: [h.blue, h.purple, h.pink, h.orange, h.red, green],
     terminal: {
       foreground: g.text,
       brightForeground: g.strong,
       dimForeground: g.comment,
       black: dark ? bgLike : fgLike,
       red: ansi(h.red),
-      green: ansi(h.green),
+      green: ansi(green),
       yellow: ansi(h.orange),
       blue: ansi(h.blue),
       magenta: ansi(h.pink),
-      cyan: ansi(h.cyan),
+      cyan: ansi(h.blue),
       white: dark ? fgLike : bgLike,
     },
   };

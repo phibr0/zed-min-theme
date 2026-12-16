@@ -18,7 +18,6 @@ const hue = {
   red: "#D32F2F",
   orange: "#CA6800",
   green: "#22863A",
-  cyan: "#008595",
   blue: "#1976D2",
   purple: "#6F42C1",
   pink: "#C2185B",

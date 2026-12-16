@@ -17,8 +17,6 @@ const ladder = {
 const hue = {
   red: "#FA7584",
   orange: "#FFAB70",
-  green: "#6ED087",
-  cyan: "#4DCCD5",
   blue: "#79B8FF",
   purple: "#B392F1",
   pink: "#E394DC",
